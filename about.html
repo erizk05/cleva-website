@@ -184,6 +184,33 @@
     color: var(--clr-primary);
     margin-top: 0.2rem;
   }
+  .about-dot-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    text-align: left;
+  }
+  .about-dot-list--compact {
+    gap: 0.35rem;
+  }
+  .about-dot-list li {
+    position: relative;
+    padding-left: 1.45rem;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #4a4a4a;
+  }
+  .about-dot-list li::before {
+    content: "\25CF";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #4a4a4a;
+    font-size: 0.85em;
+  }
 </style>
 
 <div class="container" style="padding-block: 4rem 2rem; max-width: 1200px; text-align: center;">
@@ -199,10 +226,13 @@
     <div class="about-content">
       <h2>WHO IS C.L.E.V.A</h2>
       <p>C.L.E.V.A focuses on addressing the mobility needs of marginalised communities, including persons with disabilities (PWD) and those with low incomes. The Company oﬀers a range of services, including clean fuels technology, vehicle design, manufacture, marketing, and customer services, catering to both government and private sector clients.</p>
-      <p>C.L.E.V.A  operates on the principles of I.D.E.A. The Company:
-        Identiﬁes, qualiﬁes, and quantiﬁes pollution problems in the transport sector.
-        Develops feasible solutions by considering various factors;
-        Engages qualiﬁed stakeholders; and Applies alternative fuel solutions through direct participation and international partnerships.</p>
+      <p style="margin-bottom: 0.5rem;">C.L.E.V.A operates on the principles of I.D.E.A. The Company:</p>
+      <ul class="about-dot-list about-dot-list--compact">
+        <li>Identifies, qualifies, and quantifies pollution problems in the transport sector.</li>
+        <li>Develops feasible solutions by considering various factors.</li>
+        <li>Engages qualified stakeholders.</li>
+        <li>Applies alternative fuel solutions through direct participation and international partnerships.</li>
+      </ul>
     </div>
     <div style="display: flex; justify-content: center; align-items: center; padding: 2rem;">
       <svg viewBox="0 0 400 400" style="width: 100%; max-width: 450px; height: auto;">
@@ -229,7 +259,10 @@
     <div class="about-grid" style="grid-template-columns: 1fr;">
       <div class="about-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
         <h2>WHY C.L.E.V.A STANDS OUT</h2>
-        <p>C.L.E.V.A. is at the forefront of the clean energy revolution, oﬀering 100% electric-powered vehicles that produce zero emissions. As governments and societies increasingly prioritise environmental sustainability, investing in C.L.E.V.A. aligns with the global shift towards cleaner and greener transportation.</p>
+        <ul class="about-dot-list">
+          <li>What sets C.L.E.V.A. apart is our uncompromising dedication to purpose-built design and comprehensive ecosystem support. We do not offer one-size-fits-all solutions; we engineer vehicles tailored to specific regional challenges and operational realities.</li>
+          <li>C.L.E.V.A. is at the forefront of the clean energy revolution, offering 100% electric-powered vehicles that produce zero emissions. As governments and societies increasingly priorities environmental sustainability, investing in C.L.E.V.A. aligns with the global shift towards cleaner and greener transportation.</li>
+        </ul>
       </div>
     </div>
     
@@ -259,7 +292,7 @@
   </div>
 </section>
 
-<!-- SERVICING MARGINALISED COMMUNITIES -->
+<!-- SERVING MARGINALISED COMMUNITIES -->
 <section class="about-section" style="background-color: #1a1a1a; color: #fff; border: none; margin-bottom: -80px;">
   <div class="container" style="max-width: 1200px; padding-block: 2rem;">
     <div class="about-grid" style="gap: 4rem;">
